@@ -1,1 +1,1 @@
-Welcome to my Entomology and Plant Pathology 531 (EPP531) wiki!
+Welcome to my Applied Genome Analytics Course (EPP531) wiki!
