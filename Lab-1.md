@@ -1,4 +1,4 @@
-## Introduction to Command Line (1)
+## Introduction to Command Line
 
 1. Create a new screen named "LAB_1".
 ```
