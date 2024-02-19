@@ -1,4 +1,4 @@
-## Introduction of Command Line (2)
+## Introduction of Command Line (Cont'd)
 
 1. Download the Arabidopsis Genome.
 ```
