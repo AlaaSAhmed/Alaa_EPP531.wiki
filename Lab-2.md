@@ -1,4 +1,4 @@
-## Introduction of Command Line (2):
+## Introduction of Command Line (2)
 
 1. Download the Arabidopsis Genome.
 ```
@@ -26,7 +26,7 @@ wget https://www.arabidopsis.org/download_files/Sequences/Araport11_blastsets/Ar
 gunzip Araport11_pep_20220914.gz
 ```
 
-## Introduction to Blast:
+## Introduction to Blast
 
 6. Loading the program "Blast" and download the Zebrafish protein sequences.
 ```
