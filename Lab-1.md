@@ -54,9 +54,7 @@ rm Myfile_1.txt
 scp ./Desktop/Myfile_1.txt aahmed26@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/alaa/Commandline_Lab/Myfile_1.txt
 ```
 
-11. Download the data onto your computer. 
-
-[Data](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
+11. Download the data onto your computer from [Here](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
 
 12. Import the folder to the current working directory.
 ```
