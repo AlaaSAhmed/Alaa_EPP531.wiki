@@ -47,7 +47,7 @@ blastp -query ../Lab_1/Data/mgProteome.fasta -db zebrafish.1.protein.faa -out ze
 
 9. Discuss the results: 
 
-The highest alignment score is 60, which makes sense due to the huge taxonomic gap between zebrafish and Mycoplasma genitalium. 
+* The highest alignment score is 60, which makes sense due to the huge taxonomic gap between zebrafish and _Mycoplasma genitalium_. 
 
 10. Run the same commands using program "Diamond".
 ```
