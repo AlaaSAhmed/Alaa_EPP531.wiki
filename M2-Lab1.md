@@ -53,6 +53,7 @@ spack load fastqc
 ```
 
 Run FastQC on Hi-C Files
+
 *Haven't done this yet, but will upload the results when I do!*
 ```
 fastqc *fastq.gz -o Hi-C_fastqc
@@ -68,6 +69,7 @@ seqtk sample -s100 sassafras_bedtools_HiFI_reads.fq 4233255 > sassafras_80x-hifi
 ## Step 5: Genome Assembly with Hifi Data:
 
 Create a bash script `hifiasm.sh` with the following command:
+
 *haven't run this either, but will upload the results once I do*
 ```
 /sphinx_local/software/hifiasm/hifiasm \
