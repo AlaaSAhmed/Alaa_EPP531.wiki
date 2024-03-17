@@ -113,7 +113,7 @@ conda config --set channel_priority strict
 ```
 
 
-# Miscallenious:
+# Miscellaneous:
 
 To check whether the md5sum numbers are matching in the bam file, run these commands- 
 ```
