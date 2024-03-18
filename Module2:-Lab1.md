@@ -61,9 +61,7 @@ fastqc *fastq.gz -o Hi-C_fastqc
 
 ## Step 4: Downsampling HiFi Reads (from 103x to 80x)
 
-The total number of reads in the 103x coverage is 5450316 \n
-Hence, the desired number of reads to downsample my data to 80x coverage is (5450316/103) * 80 = 4233255 reads. \n
-We add this number to the seqtk command as follows-
+The total number of reads in the 103x coverage is 5450316. Hence, the desired number of reads to downsample my data to 80x coverage is (5450316/103) * 80 = 4233255 reads. So we add this number to the seqtk command as follows-
 
 ```
 spack load seqtk@1.3%gcc@8.4.1
