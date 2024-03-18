@@ -37,6 +37,11 @@ Run LongQC:
 ```
 apptainer exec -B $PWD -B /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/ /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 4 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
 ```
+
+Import LongQC results to personal device:
+```
+scp aahmed26@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/alaa/Lab_3/1_Data/longqc_out/web_summary.html .
+```
 [LongQC Results](https://github.com/AlaaSAhmed/Alaa_EPP531/blob/main/LongQC_results_Alaa.html)
 
 ## Step 2: Converting BAM to Fastq
@@ -58,6 +63,10 @@ Run FastQC on Hi-C Files
 ```
 mkdir Hi-C_fastqc
 fastqc *fastq.gz -o Hi-C_fastqc
+```
+Import FastQC results to personal device:
+```
+scp aahmed26@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/alaa/Lab_3/1_Data/Hi-C_fastqc/*.html Desktop/
 ```
 [FastQC R1 Results](https://github.com/AlaaSAhmed/Alaa_EPP531/blob/main/salbidum01_1334141_S3HiC_R1_fastqc_Alaa.html) | [FastQC R2 Results](https://github.com/AlaaSAhmed/Alaa_EPP531/blob/main/salbidum01_1334141_S3HiC_R2_fastqc_Alaa.html)
 ## Step 4: Downsampling HiFi Reads (from 103x to 80x)
