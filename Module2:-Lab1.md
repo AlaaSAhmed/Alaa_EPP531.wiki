@@ -37,6 +37,7 @@ Run LongQC:
 ```
 apptainer exec -B $PWD -B /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/ /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 4 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
 ```
+[LongQC Results](https://github.com/AlaaSAhmed/Alaa_EPP531/blob/main/LongQC_results_Alaa.html)
 
 ## Step 2: Converting BAM to Fastq
 
