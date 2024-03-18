@@ -59,7 +59,11 @@ Run FastQC on Hi-C Files
 fastqc *fastq.gz -o Hi-C_fastqc
 ```
 
-## Step 4: Downsampling HiFi Reads (80x)
+## Step 4: Downsampling HiFi Reads (from 103x to 80x)
+
+The total number of reads in the 103x coverage is 5450316
+Hence, the desired number of reads to downsample my data to 80x coverage is (5450316/103) * 80 = 4233255 reads.
+We add this number to the seqtk command as follows-
 
 ```
 spack load seqtk@1.3%gcc@8.4.1
@@ -70,7 +74,7 @@ seqtk sample -s100 sassafras_bedtools_HiFI_reads.fq 4233255 > sassafras_80x-hifi
 
 Create a bash script `hifiasm.sh` with the following command:
 
-*haven't run this either, but will upload the results once I do*
+*haven't run this either*
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_no_Hi-C \
