@@ -57,6 +57,7 @@ Run FastQC on Hi-C Files
 
 *Haven't done this yet, but will upload the results when I do!*
 ```
+mkdir Hi-C_fastqc
 fastqc *fastq.gz -o Hi-C_fastqc
 ```
 
