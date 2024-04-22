@@ -10,7 +10,7 @@ cd Mapping
 
 
 
-##5. Download RNA-seq data
+## 5. Download RNA-seq data
 in the txt file `accession_list`, paste these accession numbers
 
 ```
@@ -35,7 +35,7 @@ cat SRR1909126.fastq SRR1909127.fastq > Redbud_rnaseq_single.fastq
 gzip Redbud_rnaseq_single.fastq
 ```
 
-###6. STAR index the masked genome
+## 6. STAR index the masked genome
 
 First, soft link the masked genome (from Jackson, who ran the Repeat Masker part)-
 ```
@@ -50,7 +50,7 @@ STAR \
         --genomeFastaFiles Redbud_Genome_Hap2.fasta.masked \
         --runThreadN 3
 ```
-###7. STAR Mapping the RNA-seq Data
+## 7. STAR Mapping the RNA-seq Data
 
 ```
 STAR \
