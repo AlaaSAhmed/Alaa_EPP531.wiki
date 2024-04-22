@@ -35,3 +35,12 @@ bash /pickett_shared/software/3d-dna-201008/finalize/finalize-output-w-stats.sh 
         final \
         >& assembly-CP_filtered.fasta.filtered.out
 ```
+
+## SyRi
+
+```
+mkdir Syri
+cd Syri
+```
+
+*analysis in progress*
