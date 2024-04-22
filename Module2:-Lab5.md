@@ -1,6 +1,6 @@
 # 3D-DNA
 
-Note: This part was run by my teammate Jackson
+Note: This part was run by my teammate, Jackson
 
 
 In `Lab_8/` directory- 
