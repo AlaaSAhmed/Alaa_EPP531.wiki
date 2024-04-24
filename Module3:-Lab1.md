@@ -71,3 +71,60 @@ Move all results to a new directory
 mkdir Results
 mv Redbud_Hap1-rna_* Results/
 ```
+
+## 9. BRAKER
+Note: this part is ran by our teammate, Jackson. 
+
+first, make the BRAKER directory and copy the input files into it-
+```
+mkdir BRAKER
+cd BRAKER/
+
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Ragtag_Salsa_Hap2.masked.fasta .
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam .
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Viridiplantae.fa .
+```
+Set the path for BRAKER and AUGUSTUS config files-
+```
+export BRAKER_SIF=/sphinx_local/images/braker3_latest.sif
+export AUGUSTUS_CONFIG_PATH=~/miniconda3/envs/busco/config
+echo $AUGUSTUS_CONFIG_PATH
+```
+Set path for AUGUSTUS config file in singularity interactive shell
+```
+singularity shell -B $PWD $BRAKER_SIF
+export AUGUSTUS_CONFIG_PATH=~/miniconda3/envs/busco/config
+echo $AUGUSTUS_CONFIG_PATH
+
+#Exit the interactive shell
+Ctrl + D
+```
+
+Create a new directory-
+
+```
+mkdir braker_hap1
+```
+
+Then, run BRAKER
+```
+singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --genome=Redbud_Ragtag_Salsa_Hap2.masked.fasta \
+--bam=Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam \
+--prot_seq=Viridiplantae.fa \
+--workingdir=braker_hap1 \
+--threads 5 \
+--useexisting \
+--gff3 \
+--AUGUSTUS_CONFIG_PATH $AUGUSTUS_CONFIG_PATH \
+--species=Ccanadensis
+```
+
+Check the gff3 file status
+
+```
+cat braker.gff3 | awk '{a[$3]++}END{for(k in a){print k,a[k]}}'
+```
+
+Run BUSCO-
+```
+```
