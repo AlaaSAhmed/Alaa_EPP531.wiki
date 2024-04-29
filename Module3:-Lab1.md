@@ -72,7 +72,7 @@ mkdir Results
 mv Redbud_Hap1-rna_* Results/
 ```
 
-## 9. BRAKER
+## 8. BRAKER
 Note: this part is ran by our teammate, Jackson. 
 
 first, make the BRAKER directory and copy the input files into it-
@@ -127,4 +127,26 @@ cat braker.gff3 | awk '{a[$3]++}END{for(k in a){print k,a[k]}}'
 
 Run BUSCO-
 ```
+```
+## 9. EnTAP
+
+Copy and rename the BRAKER protein file (I copied it from Jackson;s directory)
+```
+cp /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/Braker/braker_hap1/braker.aa Ccanadensis_protein_hap1.fasta
+```
+Load the required dependencies
+```
+spack load diamond@2.0.15%gcc@8.4.1
+spack load rsem
+spack load interproscan
+spack load transdecoder
+```
+Run EnTAP-
+```
+/sphinx_local/software/EnTAP-1.0.0/bin/EnTAP \
+--runP \
+-i Ccanadensis_protein_hap1.fasta \
+--ini /sphinx_local/software/EnTAP-1.0.0/entap_config_Oct2023.ini \
+-d /sphinx_local/software/EnTAP-1.0.0/bin/uniprot_sprot.dmnd \
+-t 5
 ```
