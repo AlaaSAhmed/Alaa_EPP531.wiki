@@ -7,9 +7,6 @@ mkdir Mapping
 cd Mapping
 ```
 
-
-
-
 ## 5. Download RNA-seq data
 in the txt file `accession_list`, paste these accession numbers
 
